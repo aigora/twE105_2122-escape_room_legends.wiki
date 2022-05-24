@@ -31,6 +31,88 @@ Al igual que en caso anterior independientemente si se elige la respuesta correc
 
 ![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/7.png)
 
+Por ultimo se abrirá la ultima caja revelando el ultimo acertijo de la habitación de las cajas.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/8.png)
+
+Si en alguna de las pruebas se elige una opción que no esta entre las mostradas o un carácter distinto, el programa pedirá que se repita la elección hasta que se elija una opción valida.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/9.png)
+
+Si has resuelto por lo menos 3 acertijos en la habitación de los acertijos el programa mostrará un mensaje que afirmará esto y que puedes pasar a la siguiente Habitación.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/10.png)
+
+Al pasar de prueba te encontraras con la "HABITACION DE LOS ENIGMAS" y encontrarás también las instrucciones de lo que hay si decides entrar.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/11.png)
+
+Al entrar encontraras 3 sobres que contienen diferentes enigmas y tendrás que resolver todos para poder pasar a la siguiente prueba.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/12.png)
+
+Se abre el primer sobre revelando una suma encriptada y se imprime también 3 opciones, si eliges la opción correcta, muestra un mensaje de que la respuesta es correcta si por el contrario eliges una opción incorrecta, muestra un mensaje de que la respuesta es incorrecta.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/13.png)
+
+Independientemente de si la respuesta anterior es correcta o incorrecta, se procederá a abrir el siguiente sobre que contiene una prueba de adivinar la palabra oculta mediante los símbolos de la parte de abajo, cada uno de los símbolos indica una letra diferente y tendrás que poner la palabra que estos forman.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/14.png)
+
+Al poner la palabra correcta se muestra un mensaje de que la respuesta del usuario es la correcta.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/15.png)
+
+Por ultimo se abre el ultimo sobre que contiene pistas para adivinar el nombre de un personaje conocido. se mostraran distintas opciones con distintos nombres y solo una de ellas es la correcta.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/16.png)
+
+Si al finalizar la ultima prueba de la "HABITACION DE LOS ENIGMAS" no lograste resolver todos de manera correcta, se muestra el mensaje que afirma que no lo lograste y que debes repetir las pruebas de la habitación nuevamente. Este bucle se realizara hasta que logres completar todos los enigmas de la habitación.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/17.png)
+
+Si lograste completar las pruebas anteriores, pasaras a la siguiente prueba, que consiste en que se muestra una imagen que contiene un código secreto, esta imagen se mostrara solo por un determinado tiempo.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/18.png)
+
+Luego que la imagen desaparece, se le preguntara al jugador si necesita ver la imagen de nuevo.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/19.png)
+
+Si se elige la opción 1 "si", se volverá a mostrar la imagen por un determinado tiempo.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/20.png)
+
+Después de mostrar la imagen se volverá a preguntar si el jugador necesita ver la imagen nuevamente. Si se elige una opción invalida que no esta en las opciones mostradas, el programa pedirá que vuelva a elegir hasta que se elige una opción valida.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/21.png)
+
+Una vez el usuario haya visto el código y seleccionado la opción de que no necesita ver de nuevo la imagen, se procederá a pedir el código de la imagen.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/22.png)
+
+Si se digita un código incorrecto, se mostrará el mensaje de que el código no es el correcto y volverá a pedir que vuelva a introducir el código. 
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/23.png)
+
+Si se digita el código correcto, se mostrará el mensaje de que pasas a la siguiente prueba.
+
+![](https://github.com/aigora/twE105_2122-escape_room_legends/blob/master/images/24.png) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
