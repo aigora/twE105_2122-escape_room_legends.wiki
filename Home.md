@@ -1,5 +1,5 @@
 # BIENVENIDOS A ESCAPE ROOM LEGENDS
-![Logo_escape_room](https://user-images.githubusercontent.com/79969798/170052481-f973d7de-77d4-4831-a940-9e30dfc97820.png)
+![logo](https://user-images.githubusercontent.com/79969798/170064756-b21128bd-cb05-4153-9337-5a418c1fd9e2.png)
 
 El objetivo del trabajo es que el usuario/jugador viva una experiencia que pondrá a prueba las habilidades y la paciencia que posee.
 En este Escape Room tendremos distintas pruebas desde juegos hasta enigmas que tendrás que resolver de manera correcta para poder salir victorioso,
