@@ -7,4 +7,8 @@ Sin nada más que añadir... ¡¡¡QUE COMIENCE EL ESCAPE ROOM!!!
 
 # FUNCIONES PRINCIPALES UTILIZADAS EN EL PROGRAMA
 
-´´´float carga(void)´´´
+```
+
+float carga(void);
+
+```
