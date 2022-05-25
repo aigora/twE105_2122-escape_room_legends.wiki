@@ -26,5 +26,110 @@ Estas funciones Se encargan de ejecutar las pruebas que el jugador debe realizar
 
 - `int habitacion(void );` : Se encarga de ejecutar una prueba de inspección, donde tendrás que buscar en distintos objetos de la habitación, la contraseña para poder abrir la puerta. 
 
+# FUNCIONES NECESARIAS PARA EL FUNCIONAMIENTO DEL PROGRAMA.
 
-  
+```
+void imprimefn(char *pf,int x,int y,int xmax,int xmin,int ymax,int ymin,int N)
+{
+//el puntero pf apunta a la matriz de caracteres que queremos imprimir
+    for(int i=xmin; i<xmax; i++)
+    {
+        //usamos este bucle for  para ddar el doble de grosor a los bloques
+        for(int k=0; k<2; k++)
+        {
+            for(int j=ymin; j<ymax; j++)
+            {
+                /*como el mapa en la matriz esta por asi decirlo encriptado lo desencriptamos con este if else
+                si las coordenadas a dibujar coinciden con las del jugador no imprimimos nada , si estas coinciden
+                con una M imprimimos una pared y si estas coinciden con un . imprimimos el fondo*/
+                if(x==i&&y==j) printf("    ");
+                else
+                {
+                    if(*(pf + i*N + j )=='M')printf("%c%c%c%c", 219,219,219,219);
+                    if(*(pf + i*N + j )=='.')printf("%c%c%c%c", 177,177,177,177);
+                    if(*(pf + i*N + j )=='/')printf("%c%c%c%c", 178,178,178,178);
+                }
+            }
+            printf("\n");
+        }
+    }
+}
+```
+- `void imprimefn(char *pf,int x,int y,int xmax,int xmin,int ymax,int ymin,int N)` : Esta función es necesaria para imprimir las pruebas del laberinto y del suelo resbaladizo.
+
+```
+void imprime(FILE *pf,int solucion)
+{
+    printf("\n\n\n\n\n\n\n\n\n\n\n\n\n");//la funciojn imprime muestra en pantalla el contenido de un fichero que le haya sido dado.
+    char foto;
+    while(fscanf(pf, "%c",&foto) !=EOF )
+    {
+        //los ficheros tienen caracteres clave por asi decirlo que pretenden realizar una accion que no se puede realizar desde el fichero como es el caso de 'º' que indica que se ha de realizar una poausa de un segundo
+        //hay otros carcteres como '%' que pretenden imprimir en pantalla numeros que haya introducido el usuario que no estan almacenados en el fichero
+        if(foto=='º') delay(1);
+        else if(foto=='^')delay(0.5);
+        else if(foto=='%') printf("%i", solucion/1000);
+        else if(foto=='#') printf("%i", (solucion%1000)/100);
+        else if(foto=='+') printf("%i", (solucion%100)/10);
+        else if(foto=='&') printf("%i", (solucion%10));
+        else printf("%c",foto);
+    }
+}
+```
+
+- `void imprime(FILE *pf,int solucion)` : Esta función es necesaria para imprimir los ficheros que se utilizan en las prueba suelo resbaladizo, laberinto, la habitación de la inspección y también para imprimir el menú inicio.
+
+```
+void casa(void )
+{
+    FILE *pf;
+    pf = fopen("Proyecto/Puerta Entrada.txt", "r"); //Esta función imprime una imagen guardada en un fichero, que se imprimirá mediante la función imprime
+    imprime(pf,0);
+    fclose(pf);
+}
+``` 
+- `void casa(void )` : Esta función imprime la casa en donde se le pregunta al usuario si desea ingresar para comenzar el Escape Room.
+
+```
+void oscuridad1(void )
+{
+    FILE *pf;
+    pf=fopen("Proyecto/Oscuridad.txt", "r"); //Esta funcion imprime una imagen guardada en un fichero, que se imprimira mediante la funcion imprime
+    imprime(pf,0);
+    getch();
+    delay(1);
+    printf("\n\n\n\n");
+}
+``` 
+
+- `void oscuridad1(void )` : Esta función imprime un fichero que contiene la introducción y las instrucciones para realizar la prueba de suelo resbaladizo.
+
+```
+void imprime1(FILE *pf,int solucion)
+{
+    //la funciojn imprime muestra en pantalla el contenido de un fichero que le haya sido dado.
+    char foto;
+    while(fscanf(pf, "%c",&foto) !=EOF )
+    {
+    printf("%c",foto);
+    }
+    printf("\n");
+    fclose(pf);
+}
+
+```
+- `void imprime1(FILE *pf,int solucion)` : Esta función es necesaria para imprimir los ficheros de las pruebas de las puertas de los enigmas y acertijos que se ejecutan en la función enigmas.
+
+```
+void delay(float number_of_seconds)
+{
+    // Converting time into milli_seconds
+    int milli_seconds = 1000 * number_of_seconds;
+    // Storing start time
+    clock_t start_time = clock();
+    // looping till required time is not achieved
+    while (clock() < start_time + milli_seconds)
+        ;
+}
+```
+- `void delay(float number_of_seconds)` : Esta función es necesaria para crear pausas antes de que se ejecute una acción en el programa, la hemos utilizado bastante.
