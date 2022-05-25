@@ -169,4 +169,4 @@ highscore(usuario,dificultad*10,puntuacion);
 
 }
 ```
-- `int main()` : Esta es la función encargada de ejecutar todo el programa de principio a fin, en ella están las anteriormente nombradas funciones principales del programa. 
+- `int main()` : Esta es la función encargada de ejecutar todo el programa de principio a fin, en ella se encuentran las anteriormente nombradas funciones principales del programa. 
