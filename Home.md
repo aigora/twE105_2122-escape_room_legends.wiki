@@ -4,3 +4,5 @@
 En ESCAPE ROOM LEGENDS el jugador se verá inmerso en un mundo que pondrá a prueba su paciencia y sus habilidades.
 Estas habilidades serán necesarias para superar diversos retos y pruebas que se interpondrán en tu camino a la victoria. En cada habitación el jugador se enfrentara a enigmas, códigos y juegos que deberá superar para pasar a la siguiente habitación. Una vez atravieses la última puerta habrás vencido a nuestro Escape Room...
 Sin nada más que añadir... ¡¡¡QUE COMIENCE EL ESCAPE ROOM!!!
+
+# FUNCIONES PRINCIPALES UTILIZADAS EN EL PROGRAMA
