@@ -1,4 +1,4 @@
-## LISTA PUNTEROS:
+## LISTA FICHEROS:
 
 ### MENU:
 * ajuste
